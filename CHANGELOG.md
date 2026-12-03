@@ -4,7 +4,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
-## [1.8.0] - 2026-11-25
+## [1.8.0] - 2026-12-03
 
 ### Added
 - Compatibility mode toggle for single-phase chargers (1P7K/One). The setting that was only in the Lektrico app is exposed by the Home Assistant `lektrico` integration from 2026.12 as `switch.<charger>_compatibility_mode`, and the card picks it up automatically: a toggle in the Parameters section, after the other switches, with no confirmation. Turn it on if your car's charging current fluctuates during the session. It is not a default quick action; add `compatibility_mode` to `quick_actions` if you want it one tap away. Three-phase chargers and Home Assistant releases before 2026.12 have no such switch, so nothing appears and nothing changes for them.
